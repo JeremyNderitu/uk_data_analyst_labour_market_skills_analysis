@@ -1,0 +1,13 @@
+# Raw data (large; available via the course)
+csv_files/
+
+# Exploratory Power BI work (not part of this project)
+reports/
+*.pbix
+
+# Local and editor files
+.DS_Store
+.vscode/
+
+# Working notes
+Claude outputs/
