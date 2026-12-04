@@ -92,10 +92,10 @@ Skill share = postings mentioning the skill ÷ **all** eligible postings, so pos
 ```
 ├── 1_pre_analysis_phase/   Profiling, quality checks, skill-label cleaning
 ├── 2_analysis_phase/       Analysis queries 1 to 9
+├── assets/                 Charts used in this README (light and dark versions)
+├── docs/                   Project plan
 ├── foundational_queries/   Guided course queries (starting point)
 ├── results/                Aggregate CSV outputs
-├── visuals/                Charts used in this README
-├── reports/                Power BI report
 └── sql_load/               Table definitions
 ```
 
