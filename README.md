@@ -85,8 +85,9 @@ Skill share = postings mentioning the skill ÷ **all** eligible postings, so pos
 
 1. Create the tables: `sql_load/CREATE_tables.sql` (PostgreSQL).
 2. Load the four CSVs into those tables. The raw data isn't included in this repository; it's available through the course.
-3. **Create the cleaned skills view:** run Step 1 of `1_pre_analysis_phase/7_skill_label_standardisation.sql`. Queries 1, 3, 7, 8 and 9 depend on it.
-4. Run `1_pre_analysis_phase/` (profiling and quality checks), then `2_analysis_phase/` in numbered order. Outputs are saved in `results/`.
+3. **Profiling and quality checks:** run files 1 to 6 in `1_pre_analysis_phase/`. These use the raw tables only.
+4. **Create the cleaned skills view:** run file 7, `1_pre_analysis_phase/7_skill_label_standardisation.sql`. Step 1 creates `skills_dim_clean`; Steps 2 and 3 list the merged skill groups. The analysis queries depend on this view, so it must exist before step 5.
+5. **Analysis:** run files 1 to 9 in `2_analysis_phase/` in order. Their outputs are the CSVs in `results/`.
 
 ```
 ├── 1_pre_analysis_phase/   Profiling, quality checks, skill-label cleaning
