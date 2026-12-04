@@ -101,4 +101,4 @@ Skill share = postings mentioning the skill ÷ **all** eligible postings, so pos
 
 ## Credits and my contribution
 
-This project started from Luke Barousse's SQL for Data Analytics course; the `foundational_queries/` folder holds the guided queries. Everything else is my own work, built with AI assistance (ChatGPT and Claude): the UK scope and cohort rules, the data-quality checks, the skill-label standardisation, the Data Architect sensitivity check, the remote comparison, the salary support thresholds, the hypotheses and the recommendation.
+This project started from Luke Barousse's SQL for Data Analytics course; the `foundational_queries/` folder holds the guided queries. Everything else is my own work, built with AI assistance (Claude code): the UK scope and cohort rules, the data-quality checks, the skill-label standardisation, the Data Architect sensitivity check, the remote comparison, the salary support thresholds, the hypotheses and the recommendation.
