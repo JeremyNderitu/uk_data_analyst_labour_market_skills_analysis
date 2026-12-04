@@ -18,7 +18,10 @@
 
 ### 1. Four skills dominate demand
 
-![Skill demand in UK Data Analyst postings](assets/01_skill_demand.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/01_skill_demand_dark.png">
+  <img src="assets/01_skill_demand.png" alt="Skill demand in UK Data Analyst postings">
+</picture>
 
 SQL appears in 2,468 of 5,070 eligible postings (48.7%), followed by Excel (42.1%), Power BI (40.1%) and Python (31.8%). The next skill, Tableau, drops to 18.8%. Beyond the top six, no skill reaches 10%. For someone choosing where to spend limited learning time, the top four are clearly the core.
 
@@ -26,7 +29,10 @@ The ranking holds under a sensitivity check. Removing the 48 postings titled "Da
 
 ### 2. Remote roles lean more technical
 
-![Skill demand by remote flag](assets/02_remote_vs_not_flagged.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/02_remote_vs_not_flagged_dark.png">
+  <img src="assets/02_remote_vs_not_flagged.png" alt="Skill demand by remote flag">
+</picture>
 
 SQL leads in both groups. Remote-flagged postings (322) mention Python (+7.9 pts), Tableau (+10.8 pts) and R (+9.0 pts) more often than postings not flagged remote (4,748), and Excel (−14.7 pts) and Power BI (−6.3 pts) less often. The remote group is small, so treat these gaps as directional rather than precise.
 
